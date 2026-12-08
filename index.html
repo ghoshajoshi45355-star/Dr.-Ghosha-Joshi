@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<!-- =====================================================================
+     Dr. Ghosha Joshi — Academic Portfolio
+     HOW TO EDIT
+       * Text/content  : edit this file (search for "PLACEHOLDER" to find
+                         everything that still needs your real details)
+       * Look & feel   : style.css  (colors are CSS variables at the top)
+       * Behaviour     : script.js
+     Items styled like  <span class="ph">Placeholder</span>  are NOT from
+     your CV — replace them, then delete the badge.
+     ===================================================================== -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Ghosha Joshi | Physiotherapist, Sports Psychologist &amp; Assistant Professor</title>
+<meta name="description" content="Dr. Ghosha Joshi — Assistant Professor of Physiotherapy at Parul Institute of Physiotherapy, Parul University. Sports physiotherapist and sports psychologist (BPT, MPT Sports, M.A. Sports Psychology), UGC-NET qualified.">
+<meta name="keywords" content="Ghosha Joshi, physiotherapist, sports physiotherapy, sports psychology, assistant professor, Parul University, Vadodara, Gujarat, rehabilitation">
+<meta name="author" content="Dr. Ghosha Joshi">
+<meta name="theme-color" content="#0b1f3a">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Dr. Ghosha Joshi | Physiotherapist &amp; Sports Psychologist">
+<meta property="og:description" content="Assistant Professor of Physiotherapy · Sports Physiotherapist · Sports Psychologist">
+<meta property="og:image" content="profile.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="icon-192.png">
+<!-- Fonts & icons are bundled locally (no internet needed) -->
+<link rel="stylesheet" href="fontawesome.css">
+<link rel="stylesheet" href="style.css">
+
+<!-- SEO: structured data (only facts from the CV) -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"Person",
+  "name":"Dr. Ghosha Joshi",
+  "jobTitle":"Assistant Professor of Physiotherapy",
+  "email":"mailto:joshighosha3@gmail.com",
+  "telephone":"+91-9099034680",
+  "worksFor":{"@type":"CollegeOrUniversity","name":"Parul University, Parul Institute of Physiotherapy","address":"Vadodara, Gujarat, India"},
+  "alumniOf":[{"@type":"CollegeOrUniversity","name":"Guru Nanak Dev University, Amritsar"},{"@type":"CollegeOrUniversity","name":"Gujarat University, Ahmedabad"}],
+  "knowsLanguage":["English","Hindi","Gujarati"],
+  "knowsAbout":["Sports physiotherapy","Sports psychology","Rehabilitation","Biomechanics","Cognitive behavioural therapy"]
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div id="loader" role="status" aria-live="polite">
+  <div class="loader-inner"><div class="loader-ring"></div><p>Dr. Ghosha Joshi</p></div>
+</div>
+<div id="progress" aria-hidden="true"></div>
+
+<!-- ============ NAVIGATION (sticky, active highlighting) ============ -->
+<header class="nav" id="nav">
+  <div class="container nav-in">
+    <a href="#hero" class="brand" aria-label="Home"><img src="logo.png" alt="" width="38" height="38"><span>Dr. Ghosha Joshi</span></a>
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#interests">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn ripple-host" id="themeToggle" aria-label="Toggle dark / light mode" title="Toggle theme"><i class="fa-solid fa-moon" id="themeIcon"></i></button>
+      <button class="icon-btn ripple-host" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ 1. HERO ============ -->
+<section id="hero" class="hero" aria-label="Introduction">
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <div class="container hero-in">
+    <div class="hero-text reveal left">
+      <span class="eyebrow glass"><i class="fa-solid fa-user-doctor"></i> Assistant Professor · Parul University</span>
+      <h1>Dr. <span class="grad-text">Ghosha Joshi</span></h1>
+      <p class="role">Assistant Professor – Physiotherapy</p>
+      <p class="typing" id="typing" aria-live="off"></p>
+      <p class="tagline">Evidence-based physiotherapy, sports rehabilitation and sports psychology — teaching the next generation of clinicians and helping athletes perform, recover and return to sport.</p>
+      <div class="cta">
+        <a href="cv.pdf" class="btn btn-primary" download><i class="fa-solid fa-download"></i> Download CV</a>
+        <a href="#contact" class="btn btn-ghost"><i class="fa-solid fa-paper-plane"></i> Get in touch</a>
+        <a href="#publications" class="btn btn-ghost"><i class="fa-solid fa-book-open"></i> View research</a>
+      </div>
+      <div class="hero-meta">
+        <span><i class="fa-solid fa-location-dot"></i>Vadodara, Gujarat</span>
+        <span><i class="fa-solid fa-id-badge"></i>GSCP Reg. No. GPC-5389</span>
+        <span><i class="fa-solid fa-language"></i>English · Hindi · Gujarati</span>
+      </div>
+    </div>
+    <div class="hero-photo reveal right">
+      <div class="photo-frame">
+        <img src="profile.jpg" alt="Portrait of Dr. Ghosha Joshi" width="896" height="1052" data-profile fetchpriority="high">
+      </div>
+      <div class="float-chip glass fc1"><i class="fa-solid fa-medal"></i> UGC-NET Qualified</div>
+      <div class="float-chip glass fc2"><i class="fa-solid fa-brain"></i> Sports Psychology</div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll to About"><i class="fa-solid fa-chevron-down"></i></a>
+</section>
+
+<!-- ============ 2. ABOUT ============ -->
+<section id="about" aria-labelledby="h-about">
+  <div class="container about-in">
+    <div class="about-photo reveal left">
+      <img src="profile.jpg" alt="Dr. Ghosha Joshi smiling in a navy blazer" loading="lazy" width="896" height="1052" data-profile>
+      <div class="about-badge glass"><b>BPT · MPT · MA</b><small>Sports focus</small></div>
+    </div>
+    <div class="about-text reveal right">
+      <p class="kicker meta">About me</p>
+      <h2 id="h-about" style="font-size:clamp(1.9rem,3.6vw,2.7rem);margin:6px 0 16px">Physiotherapist, sports psychologist &amp; educator</h2>
+      <p>Physiotherapist, Sports Physiotherapist, Sports Psychologist and Assistant Professor with experience in clinical physiotherapy, sports rehabilitation, sports psychology and academic teaching. Experienced in UG/PG teaching, clinical training, athlete assessment, injury management, rehabilitation, performance optimization and psychological support, with a focus on evidence-based practice.</p>
+      <p>Currently teaching BPT and MPT students at Parul Institute of Physiotherapy and supervising clinical postings at Parul Sevashram Hospital, while serving as Institute Sports Coordinator.</p>
+      <p>Outside work, I'm passionate about cricket — I captained my college team and we won the Intercollege tournament.</p>
+      <div class="facts">
+        <div class="fact"><small>Current role</small><span>Assistant Professor, Physiotherapy</span></div>
+        <div class="fact"><small>Affiliation</small><span>Parul University, Vadodara</span></div>
+        <div class="fact"><small>Registration</small><span>Gujarat State Council for Physiotherapy · GPC-5389</span></div>
+        <div class="fact"><small>Languages</small><span>English, Hindi, Gujarati</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. CAREER SUMMARY ============ -->
+<section id="summary" class="alt" aria-labelledby="h-summary">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Overview</span><h2 id="h-summary">Career Summary</h2><p>Clinic, field and classroom — three strands of one practice.</p><div class="bar"></div></div>
+    <div class="grid g3">
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-chalkboard-user"></i></div><h3>Academia</h3><p>Assistant Professor at Parul Institute of Physiotherapy (April 2026 – present): UG/PG lectures, practicals, clinical teaching and student mentoring.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-person-running"></i></div><h3>Sports Science</h3><p>Sports Physiotherapist &amp; Sports Psychologist at the Sports Authority of Gujarat High Performance Centre, Nadiad (June 2023 – March 2026).</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-flask"></i></div><h3>Research</h3><p>Three peer-reviewed papers on pace-bowling performance and the effect of exercise intensity on cognitive function; UGC-NET qualified for Ph.D. admission (June 2026).</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. EDUCATION TIMELINE ============ -->
+<section id="education" aria-labelledby="h-edu">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Qualifications</span><h2 id="h-edu">Education Timeline</h2><div class="bar"></div></div>
+    <div class="timeline">
+      <article class="tl-item reveal"><span class="tl-dot"><i class="fa-solid fa-award"></i></span>
+        <div class="tl-card glass"><p class="date">JUNE 2026</p><h3>UGC-NET Qualified</h3><p class="org">For admission to Ph.D.</p></div></article>
+      <article class="tl-item reveal"><span class="tl-dot"><i class="fa-solid fa-graduation-cap"></i></span>
+        <div class="tl-card glass"><p class="date">JULY 2021 – JUNE 2023</p><h3>Master of Sports Psychology</h3><p class="org">Guru Nanak Dev University, Amritsar</p>
+          <p>MYAS GNDU Department of Sports Sciences and Medicine, Amritsar, Punjab</p>
+          <span class="badge"><i class="fa-solid fa-medal"></i> Silver medalist</span><span class="badge">CGPA 8.62 / 10</span></div></article>
+      <article class="tl-item reveal"><span class="tl-dot"><i class="fa-solid fa-graduation-cap"></i></span>
+        <div class="tl-card glass"><p class="date">JULY 2019 – MAY 2021</p><h3>Master of Physiotherapy (Sports)</h3><p class="org">Guru Nanak Dev University, Amritsar</p>
+          <p>MYAS GNDU Department of Sports Sciences and Medicine, Amritsar, Punjab</p>
+          <span class="badge">CGPA 7.20 / 10</span></div></article>
+      <article class="tl-item reveal"><span class="tl-dot"><i class="fa-solid fa-graduation-cap"></i></span>
+        <div class="tl-card glass"><p class="date">JULY 2014 – JULY 2018</p><h3>Bachelor of Physiotherapy</h3><p class="org">Gujarat University, Ahmedabad</p>
+          <p>Ahmedabad Institute of Medical Sciences, Ahmedabad, Gujarat</p>
+          <span class="badge">63.72 %</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. PROFESSIONAL EXPERIENCE ============ -->
+<section id="experience" class="alt" aria-labelledby="h-exp">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Career</span><h2 id="h-exp">Professional Experience</h2><div class="bar"></div></div>
+    <div class="timeline">
+      <article class="tl-item reveal"><span class="tl-dot"><i class="fa-solid fa-chalkboard-user"></i></span>
+        <div class="tl-card glass"><p class="date">APRIL 2026 – PRESENT</p><h3>Assistant Professor – Physiotherapy</h3><p class="org">Parul Institute of Physiotherapy, Parul University, Vadodara, Gujarat</p>
+          <ul>
+            <li>Teaching undergraduate (BPT) and postgraduate (MPT) physiotherapy students through classroom lectures, practical sessions and clinical teaching in physiotherapy and allied subjects.</li>
+            <li>Conducting clinical teaching and supervision of physiotherapy students at Parul Sevashram Hospital.</li>
+            <li>Providing clinical training across Orthopaedics, Neurology, Cardiorespiratory and Rehabilitation departments.</li>
+            <li>Treating patients during OPD and IPD-based clinical postings, including patient assessment, treatment planning, therapeutic interventions and clinical decision-making.</li>
+            <li>Guiding students in patient evaluation, clinical reasoning, physiotherapy management and clinical documentation.</li>
+            <li>Facilitating integration of theoretical knowledge with hands-on clinical practice through case discussions and patient-based learning.</li>
+            <li>Assessing student performance through practical demonstrations, clinical evaluations, assignments, internal assessments and examinations.</li>
+            <li>Providing one-to-one professional mentoring to students, focusing on career development, professional skills, academic guidance and individual growth.</li>
+            <li>Serving as Institute Sports Coordinator, coordinating sports activities, student participation, trials and sports-related initiatives for the Institute of Physiotherapy.</li>
+            <li>Contributing to interdisciplinary patient care and rehabilitation while promoting evidence-based physiotherapy practice.</li>
+          </ul></div></article>
+      <article class="tl-item reveal"><span class="tl-dot"><i class="fa-solid fa-person-running"></i></span>
+        <div class="tl-card glass"><p class="date">JUNE 2023 – MARCH 2026</p><h3>Sports Physiotherapist &amp; Sports Psychologist</h3><p class="org">Sports Authority of Gujarat, High Performance Centre, Nadiad</p>
+          <ul>
+            <li>Provided physiotherapy and psychological support to athletes across Judo, Wrestling, Taekwondo, Archery, Table Tennis, Athletics and Volleyball.</li>
+            <li>Led injury prevention and performance optimization through biomechanical analysis and sport-specific conditioning.</li>
+            <li>Conducted musculoskeletal and functional screening to identify injury risks, movement dysfunctions and performance limitations.</li>
+            <li>Managed acute injuries, rehabilitation and Return-to-Sport (RTS) progression and clearance.</li>
+            <li>Provided physical and psychological support during national tournaments and team tours.</li>
+            <li>Established and developed a Sports Psychology Wing and led individual/team performance monitoring, evaluation and reporting.</li>
+            <li>Managed procurement of physiotherapy and psychological assessment/training equipment.</li>
+            <li>Assisted in recruitment of sports science personnel and implementation of organizational directives.</li>
+            <li>Strategized and implemented result-oriented organizational objectives, with regular briefing to management/authorities.</li>
+          </ul></div></article>
+      <article class="tl-item reveal"><span class="tl-dot"><i class="fa-solid fa-hospital"></i></span>
+        <div class="tl-card glass"><p class="date">NOVEMBER 2018 – APRIL 2019</p><h3>Internship</h3><p class="org">Govt Physiotherapy College, Govt Spine Institute, Ahmedabad, Gujarat</p><p>Ahmedabad Institute of Medical Sciences</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. RESEARCH INTERESTS ============ -->
+<section id="interests" aria-labelledby="h-int">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Focus areas</span><h2 id="h-int">Research Interests</h2><p>Themes drawn from my publications and professional practice.</p><div class="bar"></div></div>
+    <div class="grid g3">
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-baseball-bat-ball"></i></div><h3>Cricket &amp; Pace Bowling</h3><p>Bowling surfaces, shoulder strength, core endurance and their relationship with bowling speed in pace bowlers.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-brain"></i></div><h3>Exercise &amp; Cognition</h3><p>Acute and chronic effects of exercise intensity on cognitive functions of fastball athletes.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-heart-pulse"></i></div><h3>Sports Psychology</h3><p>Pre-competitive anxiety, cognitive behavioural therapy and psychological support for performance.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-bandage"></i></div><h3>Injury Prevention &amp; RTS</h3><p>Musculoskeletal screening, injury-risk identification and Return-to-Sport progression.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-person-walking"></i></div><h3>Biomechanics</h3><p>Biomechanical analysis and sport-specific conditioning for performance optimization.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-plus"></i></div><h3>Add more <span class="ph">Placeholder</span></h3><p>Add Ph.D. topic areas or new research themes here.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. RESEARCH PUBLICATIONS ============ -->
+<section id="publications" class="alt" aria-labelledby="h-pub">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Scholarly output</span><h2 id="h-pub">Research Publications</h2><p>Peer-reviewed journal articles.</p><div class="bar"></div></div>
+    <article class="pub glass reveal"><div class="num">1</div><div>
+      <h3>Acute &amp; chronic effects of Exercise Intensity on Cognitive Functions of Fastball Athletes</h3>
+      <p class="j">Cognitive Neurodynamics · Springer Nature</p>
+      <p class="d"><span class="badge"><i class="fa-solid fa-circle-check"></i> Scopus indexed journal</span></p>
+      <a class="link" href="https://doi.org/10.1007/s11571-024-10083-3" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> doi.org/10.1007/s11571-024-10083-3</a></div></article>
+    <article class="pub glass reveal"><div class="num">2</div><div>
+      <h3>Comparative Analysis between Effect of Shoulder Strength and Core Endurance on Bowling Speed in Pace Bowlers</h3>
+      <p class="j">Asian Pacific Journal of Health Sciences · Vol. 9, Issue 3, July–September 2022</p>
+      <p class="d"><span class="badge">UGC CARE Approved</span> e-ISSN: 2349-0659 · p-ISSN: 2350-0964</p></div></article>
+    <article class="pub glass reveal"><div class="num">3</div><div>
+      <h3>Effect of different bowling surfaces on bowling speed of pace bowlers: A cross-sectional study</h3>
+      <p class="j">Journal of Education: Ravindra Bharati University · Vol. XXII, No. 1, 2021</p>
+      <p class="d"><span class="badge">UGC CARE Approved</span> ISSN: 0972-7175</p></div></article>
+    <p class="ph-note reveal"><i class="fa-solid fa-circle-info"></i><span><span class="ph">Placeholder</span> Add Google Scholar / ORCID / Scopus profile links in the Contact section to show citation metrics.</span></p>
+  </div>
+</section>
+
+<!-- ============ 8–9. BOOKS & PATENTS ============ -->
+<section id="books" aria-labelledby="h-books">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Authorship</span><h2 id="h-books">Books &amp; Book Chapters</h2><div class="bar"></div></div>
+    <div class="grid g2">
+      <article class="card glass ph-card reveal"><div class="ico"><i class="fa-solid fa-book"></i></div><span class="ph">Placeholder</span><h3 style="margin-top:10px">Book title goes here</h3><p>Publisher · Year · ISBN. <em>None listed in the CV — delete this card if not applicable.</em></p></article>
+      <article class="card glass ph-card reveal"><div class="ico"><i class="fa-solid fa-book-bookmark"></i></div><span class="ph">Placeholder</span><h3 style="margin-top:10px">Book chapter title goes here</h3><p>Edited volume · Publisher · Year · Pages.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="patents" class="alt" aria-labelledby="h-pat">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Innovation</span><h2 id="h-pat">Patents</h2><div class="bar"></div></div>
+    <article class="card glass ph-card reveal" style="max-width:640px;margin:auto"><div class="ico"><i class="fa-solid fa-lightbulb"></i></div><span class="ph">Placeholder</span><h3 style="margin-top:10px">Patent title · Application No.</h3><p>Status (filed / published / granted) · Date. <em>No patents are listed in the CV.</em></p></article>
+  </div>
+</section>
+
+<!-- ============ 10–11. PROJECTS & GRANTS ============ -->
+<section id="projects" aria-labelledby="h-proj">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Investigations</span><h2 id="h-proj">Research Projects</h2><div class="bar"></div></div>
+    <div class="grid g3">
+      <article class="card glass ph-card reveal"><span class="ph">Placeholder</span><h3 style="margin-top:10px">Project title</h3><p>Role · Funding body · Duration · Short description.</p></article>
+      <article class="card glass ph-card reveal"><span class="ph">Placeholder</span><h3 style="margin-top:10px">Project title</h3><p>Role · Funding body · Duration · Short description.</p></article>
+      <article class="card glass ph-card reveal"><span class="ph">Placeholder</span><h3 style="margin-top:10px">Project title</h3><p>Role · Funding body · Duration · Short description.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="grants" class="alt" aria-labelledby="h-grants">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Support</span><h2 id="h-grants">Grants &amp; Funding</h2><div class="bar"></div></div>
+    <div class="grid g2">
+      <article class="card glass ph-card reveal"><div class="ico"><i class="fa-solid fa-hand-holding-dollar"></i></div><span class="ph">Placeholder</span><h3 style="margin-top:10px">Grant / scheme name</h3><p>Agency · Amount · Year · Role. <em>None listed in the CV.</em></p></article>
+      <article class="card glass ph-card reveal"><div class="ico"><i class="fa-solid fa-hand-holding-dollar"></i></div><span class="ph">Placeholder</span><h3 style="margin-top:10px">Grant / scheme name</h3><p>Agency · Amount · Year · Role.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12. AWARDS & HONORS ============ -->
+<section id="awards" aria-labelledby="h-awards">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Recognition</span><h2 id="h-awards">Awards &amp; Honors</h2><div class="bar"></div></div>
+    <div class="grid g3">
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-medal"></i></div><h3>Silver Medalist</h3><p>Master of Sports Psychology, Guru Nanak Dev University, Amritsar (2021–2023).</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-award"></i></div><h3>UGC-NET Qualified</h3><p>Eligible for admission to Ph.D. — June 2026.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-trophy"></i></div><h3>Intercollege Cricket Champions</h3><p>Captained the college cricket team to victory in the Intercollege tournament.</p></article>
+    </div>
+    <p class="ph-note reveal" style="margin-top:22px"><i class="fa-solid fa-circle-info"></i><span><span class="ph">Placeholder</span> Add further awards, fellowships or best-paper honors as cards here.</span></p>
+  </div>
+</section>
+
+<!-- ============ 13. CERTIFICATIONS ============ -->
+<section id="certifications" class="alt" aria-labelledby="h-cert">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Credentials</span><h2 id="h-cert">Certifications</h2><div class="bar"></div></div>
+    <div class="grid g3">
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-bullseye"></i></div><span class="meta">2024</span><h3>Sports Psychology for Shooting</h3><p>Certification</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-comments"></i></div><span class="meta">2023</span><h3>Advanced Training in Cognitive Behaviour Therapy (CBT)</h3><p>Certification</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-futbol"></i></div><span class="meta">2022</span><h3>FIFA Diploma in Football Medicine</h3><p>Completed</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-bandage"></i></div><span class="meta">2021</span><h3>Certified Taping Practitioner</h3><p>Kinesio-Tape · Rigid Tape</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-syringe"></i></div><span class="meta">2019</span><h3>Certified Neuro-Muscular Dry Needling Practitioner</h3><p>Certification</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-id-card"></i></div><span class="meta">Professional affiliation</span><h3>Gujarat State Council for Physiotherapy</h3><p>Member · Registration No. GPC-5389</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 14–15. FDPs, WORKSHOPS, CONFERENCES ============ -->
+<section id="fdp" aria-labelledby="h-fdp">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Continuing education</span><h2 id="h-fdp">Faculty Development Programs (FDPs)</h2><div class="bar"></div></div>
+    <div class="grid g2">
+      <article class="card glass ph-card reveal"><span class="ph">Placeholder</span><h3 style="margin-top:10px">FDP title</h3><p>Organizer · Dates · Duration. <em>No FDPs are listed in the CV.</em></p></article>
+      <article class="card glass ph-card reveal"><span class="ph">Placeholder</span><h3 style="margin-top:10px">FDP title</h3><p>Organizer · Dates · Duration.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="workshops" class="alt" aria-labelledby="h-ws">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Engagements</span><h2 id="h-ws">Workshops, Conferences &amp; Seminars</h2><div class="bar"></div></div>
+    <div class="grid g2" style="margin-bottom:34px">
+      <article class="card glass ph-card reveal"><span class="ph">Placeholder</span><h3 style="margin-top:10px">Conference / workshop title</h3><p>Role (attendee / presenter / resource person) · Venue · Date.</p></article>
+      <article class="card glass ph-card reveal"><span class="ph">Placeholder</span><h3 style="margin-top:10px">Seminar title</h3><p>Role · Venue · Date.</p></article>
+    </div>
+    <div class="card glass reveal">
+      <h3><i class="fa-solid fa-flag-checkered" style="color:var(--accent);margin-right:8px"></i>Competitions &amp; Tournaments (from CV)</h3>
+      <div class="chips" style="margin-top:14px">
+        <span class="chip">All India University Games, Judo</span>
+        <span class="chip">Senior Champion of Champions, Taekwondo</span>
+        <span class="chip">West Zone Judo Championship for Cadets, Junior &amp; Senior</span>
+        <span class="chip">School Games Archery Nationals 2024</span>
+        <span class="chip">Adi Shakti National Women's Archery Competition</span>
+        <span class="chip">Senior National Competition, Judo</span>
+        <span class="chip">School Games Archery Nationals 2025</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 16. TEACHING EXPERTISE ============ -->
+<section id="teaching" aria-labelledby="h-teach">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Pedagogy</span><h2 id="h-teach">Teaching Expertise</h2><p>UG (BPT) and PG (MPT) teaching, from lecture hall to hospital ward.</p><div class="bar"></div></div>
+    <div class="grid g3">
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-chalkboard"></i></div><h3>Classroom &amp; Practicals</h3><p>Lectures and practical sessions in physiotherapy and allied subjects for BPT and MPT students.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-hospital-user"></i></div><h3>Clinical Teaching</h3><p>Supervision at Parul Sevashram Hospital across Orthopaedics, Neurology, Cardiorespiratory and Rehabilitation; OPD and IPD postings.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-diagram-project"></i></div><h3>Clinical Reasoning</h3><p>Guiding patient evaluation, clinical reasoning, physiotherapy management and documentation.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-people-arrows"></i></div><h3>Case-based Learning</h3><p>Case discussions and patient-based learning that integrate theory with hands-on practice.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-clipboard-check"></i></div><h3>Assessment</h3><p>Practical demonstrations, clinical evaluations, assignments, internal assessments and examinations.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-futbol"></i></div><h3>Sports Coordination</h3><p>Institute Sports Coordinator for the Institute of Physiotherapy: activities, trials and student participation.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 17–18. TECHNICAL SKILLS, SOFTWARE & TOOLS ============ -->
+<section id="skills" class="alt" aria-labelledby="h-skills">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Expertise</span><h2 id="h-skills">Technical Skills</h2><div class="bar"></div></div>
+    <div class="grid g2" style="align-items:start">
+      <div class="card glass reveal">
+        <h3>Clinical Experience</h3>
+        <div class="chips" style="margin-top:14px">
+          <span class="chip"><i class="fa-solid fa-futbol"></i>Sports Medicine</span>
+          <span class="chip"><i class="fa-solid fa-person-walking"></i>Rehabilitation</span>
+          <span class="chip"><i class="fa-solid fa-bone"></i>Musculoskeletal &amp; Orthopedic</span>
+          <span class="chip"><i class="fa-solid fa-brain"></i>Neuro-physiotherapy</span>
+          <span class="chip"><i class="fa-solid fa-people-group"></i>Community Health &amp; Rehabilitation</span>
+          <span class="chip"><i class="fa-solid fa-lungs"></i>Cardiovascular &amp; Respiratory</span>
+          <span class="chip"><i class="fa-solid fa-baby"></i>Pediatrics</span>
+          <span class="chip"><i class="fa-solid fa-person-cane"></i>Geriatric Physiotherapy</span>
+          <span class="chip"><i class="fa-solid fa-gears"></i>Biomechanics &amp; Kinesiology</span>
+          <span class="chip"><i class="fa-solid fa-bolt"></i>Electro Diagnostics</span>
+          <span class="chip"><i class="fa-solid fa-hands"></i>Manual Therapy &amp; Taping</span>
+          <span class="chip"><i class="fa-solid fa-comments"></i>Cognitive Behavioral Therapy</span>
+          <span class="chip"><i class="fa-solid fa-face-grin-beam-sweat"></i>Pre-competitive Anxiety</span>
+          <span class="chip"><i class="fa-solid fa-flag-checkered"></i>Return to Sports Programming</span>
+        </div>
+      </div>
+      <div class="card glass reveal">
+        <h3>Core Competencies</h3>
+        <ul class="list-check" style="margin-top:10px">
+          <li>Need assessment through keen observation and counselling with patience</li>
+          <li>Understanding the physiological and psychological challenges faced by sportspersons</li>
+          <li>Person-specific total wellness solutions, both preventive and curative</li>
+          <li>Enhancing player performance by improving cognitive functions</li>
+          <li>Designing training programs for individuals and teams</li>
+          <li>Impact assessment of training and interventions</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card glass reveal" style="margin-top:24px">
+      <h3>Languages</h3>
+      <div class="bars" style="margin-top:16px">
+        <div class="bar-row"><div class="top"><span>English</span></div><div class="track" role="progressbar" aria-label="English proficiency" aria-valuenow="71" aria-valuemin="0" aria-valuemax="100"><div class="fill" data-level="71"></div></div></div>
+        <div class="bar-row"><div class="top"><span>Hindi</span></div><div class="track" role="progressbar" aria-label="Hindi proficiency" aria-valuenow="71" aria-valuemin="0" aria-valuemax="100"><div class="fill" data-level="71"></div></div></div>
+        <div class="bar-row"><div class="top"><span>Gujarati</span></div><div class="track" role="progressbar" aria-label="Gujarati proficiency" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100"><div class="fill" data-level="86"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tools" aria-labelledby="h-tools">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Toolkit</span><h2 id="h-tools">Software &amp; Tools</h2><div class="bar"></div></div>
+    <div class="card glass ph-card reveal" style="max-width:820px;margin:auto">
+      <span class="ph">Placeholder</span>
+      <p style="margin:10px 0 14px">The CV does not list software. Replace these sample chips with the statistical, motion-analysis or assessment tools you actually use.</p>
+      <div class="chips">
+        <span class="chip"><i class="fa-solid fa-chart-column"></i>Statistical software</span>
+        <span class="chip"><i class="fa-solid fa-video"></i>Motion / video analysis</span>
+        <span class="chip"><i class="fa-solid fa-clipboard-list"></i>Psychological assessment tools</span>
+        <span class="chip"><i class="fa-solid fa-file-word"></i>Office suite</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 19. STUDENT GUIDANCE / MENTORSHIP ============ -->
+<section id="mentorship" class="alt" aria-labelledby="h-mentor">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Guidance</span><h2 id="h-mentor">Student Guidance &amp; Mentorship</h2><div class="bar"></div></div>
+    <div class="grid g2">
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-user-graduate"></i></div><h3>One-to-one Mentoring</h3><p>Professional mentoring focused on career development, professional skills, academic guidance and individual growth.</p></article>
+      <article class="card glass reveal"><div class="ico"><i class="fa-solid fa-hands-holding-circle"></i></div><h3>Clinical Supervision</h3><p>Guiding students through patient evaluation, treatment planning and documentation during clinical postings.</p></article>
+    </div>
+    <p class="ph-note reveal" style="margin-top:22px"><i class="fa-solid fa-circle-info"></i><span><span class="ph">Placeholder</span> Add dissertation / thesis supervision, student names or research projects guided once available.</span></p>
+  </div>
+</section>
+
+<!-- ============ 20. ACHIEVEMENTS & STATISTICS ============ -->
+<section id="stats" aria-labelledby="h-stats">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">At a glance</span><h2 id="h-stats">Achievements &amp; Statistics</h2><p>Figures below are counted from the CV. Tiles marked as placeholders show 0 until you edit <code>data-target</code>.</p><div class="bar"></div></div>
+    <div class="grid g4 stats">
+      <div class="stat glass reveal"><i class="fa-solid fa-file-lines"></i><div class="n"><span class="count" data-target="3">0</span></div><p>Publications</p></div>
+      <div class="stat glass reveal"><i class="fa-solid fa-certificate"></i><div class="n"><span class="count" data-target="5">0</span></div><p>Certifications</p></div>
+      <div class="stat glass reveal"><i class="fa-solid fa-briefcase"></i><div class="n"><span class="count" data-target="3">0</span>+</div><p>Years of Experience</p></div>
+      <div class="stat glass reveal"><i class="fa-solid fa-person-running"></i><div class="n"><span class="count" data-target="7">0</span></div><p>Sports Disciplines Supported</p></div>
+      <div class="stat glass reveal ph-card"><i class="fa-solid fa-quote-right"></i><div class="n"><span class="count" data-target="0">0</span></div><p>Citations <span class="ph">Placeholder</span></p></div>
+      <div class="stat glass reveal ph-card"><i class="fa-solid fa-diagram-project"></i><div class="n"><span class="count" data-target="0">0</span></div><p>Projects <span class="ph">Placeholder</span></p></div>
+      <div class="stat glass reveal ph-card"><i class="fa-solid fa-trophy"></i><div class="n"><span class="count" data-target="0">0</span></div><p>Awards <span class="ph">Placeholder</span></p></div>
+      <div class="stat glass reveal ph-card"><i class="fa-solid fa-book"></i><div class="n"><span class="count" data-target="0">0</span></div><p>Books <span class="ph">Placeholder</span></p></div>
+      <div class="stat glass reveal ph-card"><i class="fa-solid fa-chalkboard"></i><div class="n"><span class="count" data-target="0">0</span></div><p>Workshops <span class="ph">Placeholder</span></p></div>
+      <div class="stat glass reveal ph-card"><i class="fa-solid fa-lightbulb"></i><div class="n"><span class="count" data-target="0">0</span></div><p>Patents <span class="ph">Placeholder</span></p></div>
+      <div class="stat glass reveal ph-card"><i class="fa-solid fa-user-graduate"></i><div class="n"><span class="count" data-target="0">0</span></div><p>Students Guided <span class="ph">Placeholder</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY (lightbox, lazy-loaded) ============ -->
+<section id="gallery" class="alt" aria-labelledby="h-gal">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Moments</span><h2 id="h-gal">Gallery</h2><p><span class="ph">Placeholder</span> Replace gallery-1.jpg … gallery-4.jpg with your own photos (keep the same file names).</p><div class="bar"></div></div>
+    <div class="gallery">
+      <button class="gal-item reveal" data-cap="Clinical practice"><img src="gallery-1.jpg" alt="Gallery placeholder: clinical practice" loading="lazy" width="900" height="600"><span>Clinical practice</span></button>
+      <button class="gal-item reveal" data-cap="Sports rehabilitation"><img src="gallery-2.jpg" alt="Gallery placeholder: sports rehabilitation" loading="lazy" width="900" height="600"><span>Sports rehabilitation</span></button>
+      <button class="gal-item reveal" data-cap="Teaching &amp; mentoring"><img src="gallery-3.jpg" alt="Gallery placeholder: teaching and mentoring" loading="lazy" width="900" height="600"><span>Teaching &amp; mentoring</span></button>
+      <button class="gal-item reveal" data-cap="Conferences &amp; events"><img src="gallery-4.jpg" alt="Gallery placeholder: conferences and events" loading="lazy" width="900" height="600"><span>Conferences &amp; events</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 21. TESTIMONIALS ============ -->
+<section id="testimonials" aria-labelledby="h-test">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Kind words</span><h2 id="h-test">Testimonials</h2><p><span class="ph">Placeholder</span> No testimonials are in the CV. Add genuine quotes with permission.</p><div class="bar"></div></div>
+    <div class="grid g3">
+      <blockquote class="testi glass ph-card reveal"><div class="q"><i class="fa-solid fa-quote-left"></i></div><p>“Add a genuine quote from a student, athlete or colleague here.”</p><div class="who">Name</div><small>Role / Institution</small></blockquote>
+      <blockquote class="testi glass ph-card reveal"><div class="q"><i class="fa-solid fa-quote-left"></i></div><p>“Add a genuine quote from a student, athlete or colleague here.”</p><div class="who">Name</div><small>Role / Institution</small></blockquote>
+      <blockquote class="testi glass ph-card reveal"><div class="q"><i class="fa-solid fa-quote-left"></i></div><p>“Add a genuine quote from a student, athlete or colleague here.”</p><div class="who">Name</div><small>Role / Institution</small></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 22. RESUME DOWNLOAD ============ -->
+<section id="resume" class="alt" aria-labelledby="h-resume">
+  <div class="container">
+    <div class="cv-box glass reveal">
+      <img src="resume-thumbnail.png" alt="Preview of Dr. Ghosha Joshi's CV" loading="lazy" width="496" height="702">
+      <div>
+        <span class="meta">Curriculum Vitae</span>
+        <h2 id="h-resume" style="font-size:2rem;margin:6px 0 12px">Download my résumé</h2>
+        <p style="color:var(--muted);margin-bottom:22px">A complete overview of my education, clinical and academic experience, publications and certifications.</p>
+        <div class="cta"><a href="cv.pdf" class="btn btn-primary" download><i class="fa-solid fa-file-pdf"></i> Download CV (PDF)</a><a href="cv.pdf" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i> View online</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 23–26. CONTACT, SOCIAL LINKS, MAP ============ -->
+<section id="contact" aria-labelledby="h-contact">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">Let's connect</span><h2 id="h-contact">Contact</h2><p>For collaborations, invited talks, student queries or research partnerships.</p><div class="bar"></div></div>
+    <div class="contact-in">
+      <div class="c-info glass reveal left">
+        <img class="c-photo" src="profile.jpg" alt="Dr. Ghosha Joshi" loading="lazy" width="96" height="96" data-profile>
+        <h3>Dr. Ghosha Joshi</h3>
+        <p style="color:var(--muted)">Assistant Professor – Physiotherapy</p>
+        <div class="c-row"><span class="ico"><i class="fa-solid fa-envelope"></i></span><div><small>Email</small><a href="mailto:joshighosha3@gmail.com">joshighosha3@gmail.com</a></div></div>
+        <div class="c-row"><span class="ico"><i class="fa-solid fa-phone"></i></span><div><small>Phone</small><a href="tel:+919099034680">+91 90990 34680</a></div></div>
+        <!-- Address is taken from the CV. Replace with your office address if you prefer not to show a home address. -->
+        <div class="c-row"><span class="ico"><i class="fa-solid fa-location-dot"></i></span><div><small>Address</small><address style="font-style:normal">Plot no 762/2, Jagruti Park Soc., Sector 30,<br>Gandhinagar, Gujarat, 382030</address></div></div>
+        <p style="margin-top:22px;font-weight:600">Find me online</p>
+        <!-- 25. SOCIAL LINKS — replace each href="#" with your real profile URL -->
+        <div class="socials" aria-label="Social media links">
+          <a href="#" data-ph="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" data-ph="Google Scholar" aria-label="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>
+          <a href="#" data-ph="ORCID" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a>
+          <a href="#" data-ph="ResearchGate" aria-label="ResearchGate"><i class="fa-brands fa-researchgate"></i></a>
+          <a href="#" data-ph="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" data-ph="Scopus" aria-label="Scopus"><i class="fa-solid fa-book-open"></i></a>
+          <a href="#" data-ph="YouTube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" data-ph="X (Twitter)" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+        <p class="ph-note" style="margin-top:12px"><i class="fa-solid fa-circle-info"></i><span><span class="ph">Placeholder</span> Social URLs are not in the CV.</span></p>
+      </div>
+
+      <!-- Contact form: opens the visitor's email app addressed to you (works on static hosting).
+           For a real form backend, set action="https://formspree.io/f/YOUR_ID" and method="POST" and see script.js. -->
+      <form class="glass reveal right" id="contactForm" novalidate aria-label="Contact form">
+        <div class="field"><label for="cName">Your name</label><input id="cName" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="cEmail">Your email</label><input id="cEmail" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="cSubject">Subject</label><input id="cSubject" name="subject" type="text"></div>
+        <div class="field"><label for="cMsg">Message</label><textarea id="cMsg" name="message" required></textarea></div>
+        <button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <!-- 26. GOOGLE MAPS PLACEHOLDER — change the q= value in the iframe src to your address -->
+    <div class="map glass reveal">
+      <iframe title="Map: Parul University, Vadodara" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Parul+University+Vadodara&amp;output=embed"></iframe>
+      <div class="map-cap"><span><span class="ph">Placeholder</span> Showing Parul University, Vadodara — update to your preferred location.</span><a href="https://maps.google.com/?q=Parul+University+Vadodara" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600">Open in Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ 27. FOOTER ============ -->
+<footer>
+  <div class="container">
+    <p class="brand" style="justify-content:center"><img src="logo.png" alt="" width="38" height="38"><span style="display:inline">Dr. Ghosha Joshi</span></p>
+    <p>Physiotherapist · Sports Physiotherapist · Sports Psychologist · Assistant Professor</p>
+    <div class="foot-links">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#awards">Awards</a><a href="#workshops">Workshops</a><a href="#mentorship">Mentorship</a><a href="#stats">Statistics</a><a href="#contact">Contact</a>
+    </div>
+    <p>© <span id="year">2026</span> Dr. Ghosha Joshi. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ============ FLOATING ACTION BUTTONS ============ -->
+<div class="fab-stack">
+  <a class="float-btn wa" href="https://wa.me/919099034680" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <a class="float-btn" href="tel:+919099034680" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
+  <button class="float-btn" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-btn" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
